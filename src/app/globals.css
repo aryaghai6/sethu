@@ -1,0 +1,37 @@
+@tailwind base;
+@import url("data:text/css,");
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --sethu-green:   #16a34a;
+    --sethu-orange:  #ea580c;
+    --sethu-bg:      #f8f7f4;
+    --sethu-surface: #ffffff;
+    --sethu-border:  #e2e0d9;
+    --sethu-text:    #1a1a18;
+    --sethu-muted:   #6b6963;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background-color: var(--sethu-bg);
+    color: var(--sethu-text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Touch targets — minimum 44px for mobile */
+  button, a, input, select {
+    min-height: 44px;
+  }
+
+  /* No tap highlight on mobile */
+  * { -webkit-tap-highlight-color: transparent; }
+}
+
+@layer utilities {
+  .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+  .safe-top    { padding-top: env(safe-area-inset-top); }
+}
